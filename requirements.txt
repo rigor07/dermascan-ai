@@ -1,5 +1,8 @@
-streamlit
+# CPU-only PyTorch: the default Linux wheel bundles CUDA (several GB), which
+# Streamlit Community Cloud doesn't need and may not have room for.
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.40
 pillow
-google-genai
+google-genai>=1.0
 transformers
 torch
