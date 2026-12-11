@@ -29,7 +29,7 @@ def get_setting(name, default=None):
 
 
 GEMINI_API_KEY = get_setting("GEMINI_API_KEY")
-GEMINI_MODEL = get_setting("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = get_setting("GEMINI_MODEL", "gemini-3.8-flash")
 
 # --- PAGE CONFIGURATION ---
 st.set_page_config(page_title="DermaScan AI", page_icon="🩺", layout="centered")
